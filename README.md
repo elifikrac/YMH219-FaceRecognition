@@ -36,19 +36,20 @@ Nesne Tabanlı Programlama (YMH 219) dersi için geliştirilen Windows Forms uyg
 | `Form1` | Arayüz, Timer ile kamera görüntüsünün işlenmesi, buton işlemleri |
 
 ## Ekran Görüntüleri
-**Kamera ile algılama**
+**Seçilen resimde tanıma (modelde olan kişi)**
 
-![Kamera](screenshots/kamera.png)
+![Tanıma](screenshots/resim.png)
 
-**Seçilen resimde tanıma**
+**Modelde olmayan kişi: "Bilinmiyor"**
 
-![Resim](screenshots/resim.png)
+![Bilinmiyor](screenshots/bilinmiyor.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Her karede yalnızca en büyük yüz işaretlenir ve tanınır.
 - LBPH modeli ışık ve açı değişimlerinden etkilenir; örnek sayısı arttıkça sonuç iyileşir.
 - Etiket adları görüntü üzerine yazılırken Türkçe karakterler desteklenmez.
 - Yeni örnek eklendiğinde modelin yeniden eğitilmesi için uygulama yeniden başlatılmalıdır.
+- Gizlilik nedeniyle ekran görüntüleri veri setindeki test resimleriyle alınmıştır; kamera ile algılama da aynı yöntemle çalışır.
 
 ## Veri Seti Kaynağı
 Örnek yüz fotoğrafları, Yale Üniversitesi tarafından gönüllü katılımcılarla oluşturulup araştırma/eğitim amaçlı yayımlanan **Yale Face Database**'den alınmıştır (subject01–03 → Kisi1–Kisi3). Eğitimde kullanılmayan test resimleri ayrı tutulmuştur.
