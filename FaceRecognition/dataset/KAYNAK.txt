@@ -1,0 +1,6 @@
+Bu resimler Yale Face Database'den alinmistir.
+Yale Face Database, Yale Universitesi tarafindan arastirma ve egitim amacli
+kullanim icin yayimlanmis, gonullu katilimcilarla olusturulmus bir yuz veri setidir.
+Kaynak: http://cvc.cs.yale.edu/cvc/projects/yalefaces/yalefaces.html
+Kisi1 = subject01, Kisi2 = subject02, Kisi3 = subject03
+test_resimleri klasorundeki dosyalar egitimde KULLANILMAMISTIR.
